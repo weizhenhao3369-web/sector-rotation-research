@@ -1,0 +1,6 @@
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.6
+pytest>=7.0
+# 任意：tests/test_evaluate.py の statsmodels との照合に使う（なければスキップ）
+# statsmodels>=0.14

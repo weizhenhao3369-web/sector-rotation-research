@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# 元研究のデータ・鍵・取引記録は絶対に入れない
+data/
+*.parquet
+.env
+*.key
